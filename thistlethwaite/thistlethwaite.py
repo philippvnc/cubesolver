@@ -4,7 +4,7 @@ from cubie.encoder.corner_half_turn_permutation_encoder import CornerHalfTurnPer
 from cubie.encoder.corner_orientation_encoder import CornerOrientationEncoder
 from cubie.encoder.corner_permutation_parity_encoder import CornerPermutationParityEncoder
 from cubie.encoder.corner_tetrad_encoder import CornerTetradEncoder
-from cubie.encoder.corner_tetrad_permutation_parity_encoder import CornerTetradPermutationParityEncoder
+from cubie.encoder.corner_tetrad_twist_encoder import CornerTetradTwistEncoder
 from cubie.encoder.edge_half_turn_permutation_encoder import EdgeHalfTurnPermutationEncoder
 from cubie.encoder.edge_orientation_encoder import EdgeOrientationEncoder
 from cubie.encoder.left_right_edge_slice_encoder import LeftRightEdgeSliceEncoder
@@ -68,7 +68,7 @@ class Thistlethwaite:
         left_right_edge_slice = LeftRightEdgeSliceEncoder().encode_cubie(cubie)
         corner_tetrad = CornerTetradEncoder().encode_cubie(cubie)
         permutation_parity = CornerPermutationParityEncoder().encode_cubie(cubie)
-        corner_tetrad_permutation_parity = CornerTetradPermutationParityEncoder.encode_cubie(cubie)
+        corner_tetrad_twist = CornerTetradTwistEncoder.encode_cubie(cubie)
         corner_permutation = CornerHalfTurnPermutationEncoder().encode_cubie(cubie)
         edge_permutation = EdgeHalfTurnPermutationEncoder().encode_cubie(cubie)
 
@@ -79,7 +79,7 @@ class Thistlethwaite:
         print(f"left_right_edge_slice {left_right_edge_slice}")
         print(f"corner_tetrad {corner_tetrad}")
         print(f"permutation_parity {permutation_parity}")
-        print(f"corner_tetrad_permutation_parity {corner_tetrad_permutation_parity}")
+        print(f"corner_tetrad_twist {corner_tetrad_twist}")
         print(f"corner_permutation {corner_permutation}")
         print(f"edge_permutation {edge_permutation}")
         return cubie, solution
