@@ -41,5 +41,4 @@ python build.py
 - fine tune phase 4 pruning tables
 - add typehints everywhere
 - replace debugging prints with logging
-- add building instructions
 
