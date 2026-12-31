@@ -49,7 +49,6 @@ python build.py
 
 - add turntable calibrating
 - refactor encoders
-- revisit phase 3 invariants / encoders
 - fine tune phase 4 pruning tables
 - add typehints everywhere
 - replace debugging prints with logging

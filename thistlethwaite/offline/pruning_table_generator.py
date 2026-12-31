@@ -29,7 +29,7 @@ def main():
     phase_2_2_pruning = PruningTableCreator.create(13365, Phase22Encoder().encode, Phase2().allowed_moves)
     TableSaver.save_table(phase_2_2_pruning, "phase_2_2_pruning")
 
-    phase_3_pruning = PruningTableCreator.create(19600, Phase3Encoder().encode_cubie, Phase3().allowed_moves)
+    phase_3_pruning = PruningTableCreator.create(70 * 70 * 2 * 3, Phase3Encoder().encode_cubie, Phase3().allowed_moves)
     TableSaver.save_table(phase_3_pruning, "phase_3_pruning_table")
 
     phase_4_1_pruning = PruningTableCreator.create(pow(24, 3), Phase41Encoder().encode_cubie,
