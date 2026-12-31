@@ -9,6 +9,7 @@ Code is written in micro-python using the [pybricks](https://docs.pybricks.com/e
 The algorithm is my own implementation of the classic [Thistlethwaite algorithm](https://www.jaapsch.net/puzzles/thistle.htm).<br>
 It includes [pdf building instructions](instructions.pdf) for the robot and a [brinklink studio savefile](instructions.io).<br>
 All parts needed are included in the [Lego Mindstorms 51515 set](https://www.lego.com/de-de/product/robot-inventor-51515).<br>
+This solver robot will work with a cube of any colors, as long as they are sufficiently apart, but it is recommended to use a light turning one.<br>
 
 ## Getting started
 
