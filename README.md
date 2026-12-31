@@ -1,7 +1,7 @@
 # Cube Solver
 
 
-![](/Users/philipp/funspace/cubesolver/render.png)
+![](render.png)
 
 
 This project contains code and building instructions for a lego mindstorms rubiks cube solver robot.<br>
